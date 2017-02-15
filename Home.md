@@ -10,3 +10,4 @@ Welcome to the trumpalyse wiki!
 * Visualisation of data
 * Optimize code
 * Use date of tweet for something
+* Track @-mentions and #-tags
