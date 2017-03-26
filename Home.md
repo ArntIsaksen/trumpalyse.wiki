@@ -1,6 +1,6 @@
 Welcome to the trumpalyse wiki!
 
-###Here is what you can do
+## Here is what you can do
 
 * Get live twitter data
 * Word type analysis (whatever that is)
