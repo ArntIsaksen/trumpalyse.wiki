@@ -1,6 +1,6 @@
 Welcome to the trumpalyse wiki!
 
-https://pbs.twimg.com/profile_images/833984287162638336/b9ZNLDCK.jpg
+![](https://pbs.twimg.com/profile_images/833984287162638336/b9ZNLDCK.jpg)
 
 ## Here is what you can do
 
